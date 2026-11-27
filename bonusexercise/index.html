@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Welcome | Miami Freshman Field Guide</title>
+    <meta name="description" content="A friendly guide to life at Miami University and Oxford, Ohio." />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet" />
+    <!-- Materialize CSS 1.0.0, from the official getting-started documentation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+    <a href="#main-content" class="skip-link">Skip to content</a>
+    <div class="site-topline">
+        <div class="container">
+            <span>THE FIRST-YEAR FIELD GUIDE · OXFORD, OHIO</span>
+            <span class="topline-right">Student project example · <a href="https://miamioh.edu/life-at-miami/new-students-orientation/orientation/guidebook/" target="_blank" rel="noopener noreferrer">Official guidebook</a></span>
+        </div>
+    </div>
+
+    <nav id="site-nav" aria-label="Primary navigation">
+        <div class="nav-wrapper container">
+            <!-- Official Miami RedHawks Logo Emblem + Wordmark -->
+            <a href="index.html" class="brand-link" aria-label="Miami University RedHawks Freshman Guide homepage">
+                <span class="brand-redhawk-logo" aria-hidden="true">
+                    <svg viewBox="0 0 64 56" width="52" height="46" fill="none" xmlns="http://www.w3.org/2000/svg" role="img">
+                        <!-- Bevelled Miami Block M Shield -->
+                        <path d="M4 10H18L32 30L46 10H60V17H56V43H60V50H42V43H46V24L32 43L18 24V43H22V50H4V43H8V17H4V10Z" fill="#B91C3B" stroke="#172333" stroke-width="2" stroke-linejoin="round"/>
+                        <!-- RedHawk Head Silhouette & Fierce Eye Crest -->
+                        <path d="M21 15C27 10 38 9 47 14C52 17 55 21 57 25C51 24 46 25 42 28C45 29 48 31 50 34C44 33 39 34 35 37L31 32C33 29 36 27 40 26C35 24 29 24 24 27L21 15Z" fill="#FFFFFF" stroke="#172333" stroke-width="1.8" stroke-linejoin="round"/>
+                        <path d="M36 18L44 20L38 22L36 18Z" fill="#B91C3B"/>
+                        <path d="M47 22C51 23 54 25 56 28C52 28 48 27 45 25L47 22Z" fill="#F0C58C"/>
+                    </svg>
+                </span>
+                <span class="brand-wordmark">
+                    <b>MIAMI REDHAWKS</b>
+                    <small>FRESHMAN FIELD GUIDE</small>
+                </span>
+            </a>
+
+            <div class="desktop-links">
+                <a href="index.html" class="active">Home</a>
+                <a href="#!" class="dropdown-trigger" data-target="drop-0" aria-label="Getting Started menu">Getting Started <i class="material-icons" aria-hidden="true">expand_more</i></a>
+                <a href="#!" class="dropdown-trigger" data-target="drop-1" aria-label="Campus Life menu">Campus Life <i class="material-icons" aria-hidden="true">expand_more</i></a>
+                <a href="#!" class="dropdown-trigger" data-target="drop-2" aria-label="Explore menu">Explore <i class="material-icons" aria-hidden="true">expand_more</i></a>
+                <a href="#!" class="dropdown-trigger" data-target="drop-3" aria-label="Support menu">Support <i class="material-icons" aria-hidden="true">expand_more</i></a>
+            </div>
+            <a class="nav-cta waves-effect waves-light" href="checklist.html">Get ready <i class="material-icons" aria-hidden="true">arrow_forward</i></a>
+            <button type="button" class="menu-button sidenav-trigger" data-target="mobile-nav" aria-label="Open mobile menu" aria-controls="mobile-nav">
+                <i class="material-icons" aria-hidden="true">menu</i>
+            </button>
+        </div>
+    </nav>
+
+    <ul id="drop-0" class="dropdown-content">
+        <li><a href="checklist.html">Freshman checklist</a></li>
+        <li><a href="orientation.html">Orientation &amp; Welcome</a></li>
+    </ul>
+    <ul id="drop-1" class="dropdown-content">
+        <li><a href="housing.html">Housing &amp; residence life</a></li>
+        <li><a href="dining.html">Dining &amp; food</a></li>
+        <li><a href="activities.html">Clubs &amp; activities</a></li>
+    </ul>
+    <ul id="drop-2" class="dropdown-content">
+        <li><a href="academics.html">Academics &amp; registration</a></li>
+        <li><a href="campus.html">Campus &amp; transportation</a></li>
+        <li><a href="oxford.html">Oxford, Ohio</a></li>
+    </ul>
+    <ul id="drop-3" class="dropdown-content">
+        <li><a href="support.html">Health &amp; wellness</a></li>
+        <li><a href="faq.html">FAQs &amp; contact</a></li>
+    </ul>
+
+    <ul class="sidenav" id="mobile-nav" aria-label="Mobile navigation">
+        <li>
+            <div class="mobile-header">
+                <b>MIAMI REDHAWKS GUIDE</b>
+                <p>Everything you need for day one.</p>
+            </div>
+        </li>
+        <li><a href="index.html" class="active"><i class="material-icons" aria-hidden="true">home</i> Home</a></li>
+        <li>
+            <div class="subnav-label">Get started</div>
+        </li>
+        <li><a href="checklist.html"><i class="material-icons" aria-hidden="true">checklist</i> Freshman Checklist</a></li>
+        <li><a href="orientation.html"><i class="material-icons" aria-hidden="true">event</i> Orientation &amp; Welcome</a></li>
+        <li>
+            <div class="subnav-label">Campus life</div>
+        </li>
+        <li><a href="housing.html"><i class="material-icons" aria-hidden="true">hotel</i> Housing &amp; Residence Life</a></li>
+        <li><a href="dining.html"><i class="material-icons" aria-hidden="true">restaurant</i> Dining &amp; Food</a></li>
+        <li>
+            <div class="subnav-label">Academics &amp; Town</div>
+        </li>
+        <li><a href="academics.html"><i class="material-icons" aria-hidden="true">school</i> Academics &amp; Registration</a></li>
+        <li><a href="campus.html"><i class="material-icons" aria-hidden="true">map</i> Campus &amp; Transportation</a></li>
+        <li><a href="oxford.html"><i class="material-icons" aria-hidden="true">location_city</i> Oxford, Ohio</a></li>
+        <li>
+            <div class="subnav-label">Explore</div>
+        </li>
+        <li><a href="activities.html"><i class="material-icons" aria-hidden="true">groups</i> Clubs &amp; Activities</a></li>
+        <li><a href="support.html"><i class="material-icons" aria-hidden="true">favorite</i> Wellness &amp; Support</a></li>
+        <li>
+            <div class="subnav-label">Ask</div>
+        </li>
+        <li><a href="faq.html"><i class="material-icons" aria-hidden="true">help_outline</i> FAQs &amp; Contact</a></li>
+    </ul>
+
+    <main id="main-content">
+        <section class="home-hero">
+            <div class="wide-container hero-grid">
+                <div class="hero-copy">
+                    <span class="eyebrow light">WELCOME TO THE REDHAWK FAMILY</span>
+                    <h1>New campus.<br />New people.<br /><em>Your chapter.</em></h1>
+                    <p class="hero-lead">From your first step onto campus to finding your favorite study spot, this is your friendly guide to making Miami feel like home.</p>
+                    <div class="hero-buttons">
+                        <a href="checklist.html" class="btn-large brand-btn waves-effect waves-light">Start your first-year checklist <i class="material-icons" aria-hidden="true">arrow_forward</i></a>
+                        <a href="oxford.html" class="btn-outline-light">Explore Oxford, OH <i class="material-icons" aria-hidden="true">north_east</i></a>
+                    </div>
+                    <div class="hero-smallproof">
+                        <span class="hero-proof-bubbles" aria-hidden="true"><i>★</i><i>✦</i><i>♥</i></span>
+                        <span>Made for curious, excited, a-little-nervous first-years.</span>
+                    </div>
+                </div>
+
+                <!-- 5-Image Miami University Campus Slideshow -->
+                <div class="hero-visual" aria-label="Slideshow of five Miami University campus landmarks">
+                    <div class="campus-slideshow" id="campusSlideshow" role="region" aria-roledescription="carousel" aria-label="Miami University Campus Highlights">
+                        <div class="slideshow-track">
+                            <!-- Slide 1 -->
+                            <figure class="campus-slide is-active" data-slide-index="0">
+                                <img src="https://miamioh.edu/news/_files/images/2025/04/students-many-walk-hub-near-upham-arch-600.jpg"
+                                     alt="Students walking near Upham Arch on Miami University's Oxford campus"
+                                     onerror="this.src='assets/miami-quad.svg'" />
+                                <figcaption class="slide-caption">
+                                    <span class="slide-tag">01 / 05 · ACADEMIC QUAD</span>
+                                    <b>Upham Hall &amp; The Arch</b>
+                                    <small>Iconic red-brick architecture at the heart of campus.</small>
+                                </figcaption>
+                            </figure>
+
+                            <!-- Slide 2 -->
+                            <figure class="campus-slide" data-slide-index="1" hidden>
+                                <img src="https://images.unsplash.com/photo-1541339907198-e08756dedf3f?auto=format&fit=crop&w=1000&q=80"
+                                     alt="Tree-lined red-brick academic buildings on campus"
+                                     onerror="this.src='assets/miami-quad.svg'" />
+                                <figcaption class="slide-caption">
+                                    <span class="slide-tag">02 / 05 · CENTRAL CAMPUS</span>
+                                    <b>The Hub &amp; University Seal</b>
+                                    <small>Remember the tradition: always walk around the Seal!</small>
+                                </figcaption>
+                            </figure>
+
+                            <!-- Slide 3 -->
+                            <figure class="campus-slide" data-slide-index="2" hidden>
+                                <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1000&q=80"
+                                     alt="Students gathered outside a campus student center"
+                                     onerror="this.src='assets/miami-quad.svg'" />
+                                <figcaption class="slide-caption">
+                                    <span class="slide-tag">03 / 05 · STUDENT LIFE</span>
+                                    <b>Armstrong Student Center</b>
+                                    <small>Campus living room for dining, clubs, and late-night study.</small>
+                                </figcaption>
+                            </figure>
+
+                            <!-- Slide 4 -->
+                            <figure class="campus-slide" data-slide-index="3" hidden>
+                                <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=1000&q=80"
+                                     alt="Edgar W. King Library reading and study space"
+                                     onerror="this.src='assets/miami-quad.svg'" />
+                                <figcaption class="slide-caption">
+                                    <span class="slide-tag">04 / 05 · STUDY SPACES</span>
+                                    <b>Edgar W. King Library</b>
+                                    <small>Quiet floors, group rooms, and the Howe Writing Center.</small>
+                                </figcaption>
+                            </figure>
+
+                            <!-- Slide 5 -->
+                            <figure class="campus-slide" data-slide-index="4" hidden>
+                                <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1000&q=80"
+                                     alt="Brick pedestrian walkway shaded by mature campus trees"
+                                     onerror="this.src='assets/miami-quad.svg'" />
+                                <figcaption class="slide-caption">
+                                    <span class="slide-tag">05 / 05 · OXFORD, OHIO</span>
+                                    <b>Slant Walk &amp; Campus Quads</b>
+                                    <small>Connecting High Street Uptown directly to your classes.</small>
+                                </figcaption>
+                            </figure>
+                        </div>
+
+                        <!-- Slideshow Navigation Arrows -->
+                        <button type="button" class="slide-arrow prev" id="slidePrevBtn" aria-label="Previous campus image">
+                            <i class="material-icons" aria-hidden="true">chevron_left</i>
+                        </button>
+                        <button type="button" class="slide-arrow next" id="slideNextBtn" aria-label="Next campus image">
+                            <i class="material-icons" aria-hidden="true">chevron_right</i>
+                        </button>
+
+                        <!-- Slideshow Indicator Dots -->
+                        <div class="slide-dots" role="tablist" aria-label="Choose a campus slide">
+                            <button type="button" class="slide-dot is-active" data-slide-to="0" aria-label="Slide 1: Upham Hall & The Arch" aria-selected="true"></button>
+                            <button type="button" class="slide-dot" data-slide-to="1" aria-label="Slide 2: The Hub & University Seal" aria-selected="false"></button>
+                            <button type="button" class="slide-dot" data-slide-to="2" aria-label="Slide 3: Armstrong Student Center" aria-selected="false"></button>
+                            <button type="button" class="slide-dot" data-slide-to="3" aria-label="Slide 4: Edgar W. King Library" aria-selected="false"></button>
+                            <button type="button" class="slide-dot" data-slide-to="4" aria-label="Slide 5: Slant Walk & Campus Quads" aria-selected="false"></button>
+                        </div>
+                    </div>
+
+                    <div class="hero-sticker">
+                        <i class="material-icons" aria-hidden="true">place</i>
+                        <b>Oxford, Ohio</b>
+                        <small>Love and Honor · Est. 1809</small>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <div class="container">
+            <div class="quick-panel" aria-label="Quick links">
+                <a href="checklist.html"><span class="icon-box"><i class="material-icons" aria-hidden="true">checklist</i></span><span><b>Freshman checklist</b><small>Your next steps</small></span></a>
+                <a href="orientation.html"><span class="icon-box"><i class="material-icons" aria-hidden="true">event_available</i></span><span><b>Orientation</b><small>What to expect</small></span></a>
+                <a href="oxford.html"><span class="icon-box"><i class="material-icons" aria-hidden="true">location_city</i></span><span><b>Oxford, Ohio</b><small>Town, dining &amp; hotels</small></span></a>
+                <a href="support.html"><span class="icon-box"><i class="material-icons" aria-hidden="true">volunteer_activism</i></span><span><b>Student support</b><small>We have your back</small></span></a>
+            </div>
+        </div>
+
+        <section class="section-pad">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">YOUR GUIDE TO WHAT COMES NEXT</span>
+                    <h2>Everything you need to find your footing.</h2>
+                    <p>Friendly, focused guides. No overwhelming walls of information. Pick the topic you need, and take it one step at a time.</p>
+                </div>
+                <div class="guide-grid">
+                    <a class="guide-card" href="checklist.html" style="--tint:#fce4e7;--accent:#b91c3b">
+                        <div class="gc-top"><span class="gc-icon"><i class="material-icons" aria-hidden="true">checklist</i></span><span class="gc-number">02</span></div>
+                        <h3>Freshman checklist</h3>
+                        <p>Everything to do before your first day.</p><i class="material-icons gc-arrow" aria-hidden="true">arrow_forward</i>
+                    </a>
+                    <a class="guide-card" href="orientation.html" style="--tint:#e5f1ea;--accent:#3e8067">
+                        <div class="gc-top"><span class="gc-icon"><i class="material-icons" aria-hidden="true">celebration</i></span><span class="gc-number">03</span></div>
+                        <h3>Orientation &amp; welcome</h3>
+                        <p>Meet people, explore campus, feel ready.</p><i class="material-icons gc-arrow" aria-hidden="true">arrow_forward</i>
+                    </a>
+                    <a class="guide-card" href="housing.html" style="--tint:#fff0dd;--accent:#b27a36">
+                        <div class="gc-top"><span class="gc-icon"><i class="material-icons" aria-hidden="true">hotel</i></span><span class="gc-number">04</span></div>
+                        <h3>Housing &amp; move-in</h3>
+                        <p>Make your room feel like home.</p><i class="material-icons gc-arrow" aria-hidden="true">arrow_forward</i>
+                    </a>
+                    <a class="guide-card" href="dining.html" style="--tint:#e7eff9;--accent:#4f72a5">
+                        <div class="gc-top"><span class="gc-icon"><i class="material-icons" aria-hidden="true">restaurant_menu</i></span><span class="gc-number">05</span></div>
+                        <h3>Eat well on campus</h3>
+                        <p>Dining commons, cafes, and quick bites.</p><i class="material-icons gc-arrow" aria-hidden="true">arrow_forward</i>
+                    </a>
+                    <a class="guide-card" href="academics.html" style="--tint:#efedff;--accent:#7269b1">
+                        <div class="gc-top"><span class="gc-icon"><i class="material-icons" aria-hidden="true">school</i></span><span class="gc-number">06</span></div>
+                        <h3>Academic life</h3>
+                        <p>Register, plan, and study with confidence.</p><i class="material-icons gc-arrow" aria-hidden="true">arrow_forward</i>
+                    </a>
+                    <a class="guide-card" href="campus.html" style="--tint:#e4f3f1;--accent:#3b8f8b">
+                        <div class="gc-top"><span class="gc-icon"><i class="material-icons" aria-hidden="true">map</i></span><span class="gc-number">07</span></div>
+                        <h3>Campus &amp; transit</h3>
+                        <p>Navigate buildings, buses, and campus paths.</p><i class="material-icons gc-arrow" aria-hidden="true">arrow_forward</i>
+                    </a>
+                    <a class="guide-card" href="oxford.html" style="--tint:#fff2df;--accent:#b66c27">
+                        <div class="gc-top"><span class="gc-icon"><i class="material-icons" aria-hidden="true">location_city</i></span><span class="gc-number">08</span></div>
+                        <h3>Oxford, Ohio</h3>
+                        <p>Uptown restaurants, parks, and hotel estimator.</p><i class="material-icons gc-arrow" aria-hidden="true">arrow_forward</i>
+                    </a>
+                    <a class="guide-card" href="activities.html" style="--tint:#fae9ef;--accent:#a33f73">
+                        <div class="gc-top"><span class="gc-icon"><i class="material-icons" aria-hidden="true">groups</i></span><span class="gc-number">09</span></div>
+                        <h3>Find your people</h3>
+                        <p>Clubs, events, traditions, and more.</p><i class="material-icons gc-arrow" aria-hidden="true">arrow_forward</i>
+                    </a>
+                    <a class="guide-card" href="support.html" style="--tint:#ffecde;--accent:#b9704a">
+                        <div class="gc-top"><span class="gc-icon"><i class="material-icons" aria-hidden="true">favorite</i></span><span class="gc-number">10</span></div>
+                        <h3>Your support system</h3>
+                        <p>Wellness, tutoring, and help when you need it.</p><i class="material-icons gc-arrow" aria-hidden="true">arrow_forward</i>
+                    </a>
+                    <a class="guide-card" href="faq.html" style="--tint:#e7eef1;--accent:#4c7789">
+                        <div class="gc-top"><span class="gc-icon"><i class="material-icons" aria-hidden="true">forum</i></span><span class="gc-number">11</span></div>
+                        <h3>Frequently asked</h3>
+                        <p>Good answers to everyday freshman questions.</p><i class="material-icons gc-arrow" aria-hidden="true">arrow_forward</i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section class="feature-band section-pad">
+            <div class="container feature-grid">
+                <div class="feature-art" style="background: #e5d4c6 url('assets/miami-quad.svg') center/cover no-repeat;">
+                    <img src="https://miamioh.edu/news/_files/images/2025/04/students-many-walk-hub-near-upham-arch-600.jpg" alt="Students walking past Upham Hall on Miami University's Oxford campus" loading="lazy" onerror="this.style.display='none'" />
+                    <span class="feature-photo-credit">Campus photograph: Miami University</span>
+                </div>
+                <div>
+                    <span class="eyebrow">THIS IS YOUR PLACE</span>
+                    <h2>Make the most of your Miami moment.</h2>
+                    <p class="muted">The first few weeks are about more than finding classrooms. They are your chance to build routines, try new things, and meet the people who will shape your college experience.</p>
+                    <div class="feature-quote">“You do not need to figure it all out on day one. Just take the next good step.”</div>
+                    <ul class="feature-list">
+                        <li><i class="material-icons" aria-hidden="true">check_circle</i> Look up your official orientation steps and deadlines.</li>
+                        <li><i class="material-icons" aria-hidden="true">check_circle</i> Get to know one new campus or Uptown Oxford space every week.</li>
+                        <li><i class="material-icons" aria-hidden="true">check_circle</i> Ask questions early — advisors and campus teams can help.</li>
+                    </ul>
+                    <a class="text-link" href="https://miamioh.edu/life-at-miami/new-students-orientation/orientation/guidebook/" target="_blank" rel="noopener noreferrer">Browse the official new student guidebook <i class="material-icons" aria-hidden="true">open_in_new</i></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-pad">
+            <div class="container">
+                <div class="section-header">
+                    <span class="eyebrow">THE ROADMAP</span>
+                    <h2>Three moments. One great beginning.</h2>
+                    <p>A simple way to think about your transition, from planning ahead to feeling at home.</p>
+                </div>
+                <div class="timeline-grid">
+                    <div class="timeline-card">
+                        <div class="step">STEP 01 · BEFORE YOU ARRIVE</div>
+                        <h3>Get ready.</h3>
+                        <p>Complete official requirements, prepare for orientation, and review what you will need for move-in.</p>
+                        <a class="text-link" href="checklist.html">See your checklist <i class="material-icons" aria-hidden="true">arrow_forward</i></a>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="step">STEP 02 · YOUR FIRST WEEK</div>
+                        <h3>Get curious.</h3>
+                        <p>Walk the campus, explore Uptown Oxford, and introduce yourself to someone new.</p>
+                        <a class="text-link" href="oxford.html">Explore Oxford, Ohio <i class="material-icons" aria-hidden="true">arrow_forward</i></a>
+                    </div>
+                    <div class="timeline-card">
+                        <div class="step">STEP 03 · YOUR FIRST SEMESTER</div>
+                        <h3>Get involved.</h3>
+                        <p>Build a study rhythm, join a club, and use the people and resources available to you.</p>
+                        <a class="text-link" href="activities.html">Find your people <i class="material-icons" aria-hidden="true">arrow_forward</i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-pad-sm" style="padding-top:0">
+            <div class="container">
+                <div class="cta-banner">
+                    <div>
+                        <span class="eyebrow light">YOU'VE GOT THIS</span>
+                        <h2>Every great first year starts somewhere.</h2>
+                        <p>Explore the next guide and make Miami feel a little more like home.</p>
+                    </div>
+                    <a class="btn-large waves-effect waves-light" href="checklist.html">Start the checklist <i class="material-icons" aria-hidden="true">arrow_forward</i></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="footer-brand">
+                        <span class="brand-redhawk-logo footer-logo" aria-hidden="true">
+                            <svg viewBox="0 0 64 56" width="42" height="38" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 10H18L32 30L46 10H60V17H56V43H60V50H42V43H46V24L32 43L18 24V43H22V50H4V43H8V17H4V10Z" fill="#B91C3B" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/>
+                                <path d="M21 15C27 10 38 9 47 14C52 17 55 21 57 25C51 24 46 25 42 28C45 29 48 31 50 34C44 33 39 34 35 37L31 32C33 29 36 27 40 26C35 24 29 24 24 27L21 15Z" fill="#FFFFFF"/>
+                                <path d="M36 18L44 20L38 22L36 18Z" fill="#B91C3B"/>
+                            </svg>
+                        </span>
+                        <span>Freshman Field Guide</span>
+                    </div>
+                    <p>A student-made-style introduction to life at Miami University, Oxford, Ohio. Your new chapter starts here.</p>
+                </div>
+                <div>
+                    <h3>Get started</h3>
+                    <a href="checklist.html">Freshman checklist</a>
+                    <a href="orientation.html">Orientation &amp; Welcome</a>
+                    <a href="housing.html">Housing and residence life</a>
+                </div>
+                <div>
+                    <h3>Explore Miami</h3>
+                    <a href="dining.html">Dining &amp; food</a>
+                    <a href="academics.html">Academics</a>
+                    <a href="campus.html">Campus guide</a>
+                    <a href="oxford.html">Oxford, Ohio</a>
+                    <a href="activities.html">Student activities</a>
+                </div>
+                <div>
+                    <h3>Here to help</h3>
+                    <a href="support.html">Support and wellness</a>
+                    <a href="faq.html">FAQs &amp; contact</a>
+                    <a href="https://miamioh.edu/life-at-miami/new-students-orientation/orientation/guidebook/" target="_blank" rel="noopener noreferrer">Official Miami guidebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Freshman Field Guide · Educational demonstration, not an official Miami University site.</span>
+                <span>Always verify deadlines, services, and policies on <a href="https://miamioh.edu/" target="_blank" rel="noopener noreferrer">MiamiOH.edu</a>.</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Materialize JavaScript must load before our custom JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
